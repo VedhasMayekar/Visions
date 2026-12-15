@@ -1,0 +1,5 @@
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+.htaccess text eol=lf
+README.md text eol=lf

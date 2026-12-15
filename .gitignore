@@ -1,0 +1,8 @@
+# The original HTML snapshot is not the deployable site; use index.html.
+/v.html
+
+# Local editor and operating-system files.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
