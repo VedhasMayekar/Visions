@@ -1109,6 +1109,12 @@
       padding: .5rem;
     }
 
+    #mo .modal-title {
+      flex: 1 1 0;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+
     #mo .modal-body {
       min-height: 0;
       overflow-y: auto;
@@ -1118,5 +1124,16 @@
     #mo .modal-body #mb {
       max-height: none;
       overflow: visible;
+    }
+
+    @media (max-width: 480px) {
+      #mo .btn-close {
+        display: none;
+      }
+
+      #mo .modal-title {
+        font-size: clamp(1.1rem, 5vw, 1.4rem);
+        line-height: 1.2;
+      }
     }
 
