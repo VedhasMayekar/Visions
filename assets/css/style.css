@@ -254,7 +254,7 @@
     }
     .cd { padding: 2.2rem 1.8rem; text-align: center; display: flex; flex-direction: column; align-items: center; }
     .cd .n { font-family: var(--d); font-size: 2.2rem; color: var(--g); opacity: .82; }
-    .cd h3 { font-size: 1.1rem; margin: .6rem 0; letter-spacing: .06em; }
+    .cd h3 { font-size: 1.1rem; margin: .6rem 0; color: var(--g); letter-spacing: .06em; }
     .cd p { font-family: var(--b); font-size: 1.2rem; color: #b8c9db; line-height: 1.5; }
     .cd .btn { margin-top: 1.4rem; }
 
@@ -262,6 +262,20 @@
       width: min(1140px, calc(100% - 2.5rem));
       margin: 0 auto 5rem;
     }
+    #v-contact .contact-map {
+      width: min(1140px, calc(100% - 2.5rem));
+      margin: 0 auto 5rem;
+    }
+    #v-contact .contact-map-heading { margin: 0 auto 1.5rem; text-align: center; }
+    #v-contact .contact-map-heading h2 {
+      margin: .7rem 0; font-family: var(--d); font-size: clamp(1.8rem, 4vw, 3rem);
+    }
+    #v-contact .contact-map-heading p { font: 1.1rem/1.5 var(--b); color: #b8c9db; }
+    #v-contact .contact-map-frame { height: clamp(300px, 42vw, 460px); overflow: hidden; }
+    #v-contact .contact-map-frame iframe {
+      position: relative; z-index: 2; display: block; width: 100%; height: 100%; border: 0;
+    }
+    #v-contact .contact-map-link { display: table; margin: 1.25rem auto 0; }
     #v-contact .contact-team-heading { margin: 0 auto 2.5rem; text-align: center; }
     #v-contact .contact-team-heading h2 {
       margin: .7rem 0; font-family: var(--d); font-size: clamp(1.8rem, 4vw, 3rem);
@@ -522,7 +536,7 @@
     }
     .arch .slot-hint { justify-content: flex-start; padding-top: 6.5rem; }
     .arch .n { font-family: var(--d); font-size: 4.2rem; line-height: 1; color: var(--g); text-shadow: 0 0 30px #e9b95a80; }
-    .arch h3 { font-size: 1.5rem; letter-spacing: .16em; margin: .9rem 0 .5rem; text-transform: uppercase; }
+    .arch h3 { font-size: 1.5rem; letter-spacing: .16em; margin: .9rem 0 .5rem; color: var(--g); text-transform: uppercase; }
     .arch p { font-family: var(--b); font-size: 1.2rem; color: #b8c9db; margin-bottom: 1.4rem; }
 
     .cinema-wrap {

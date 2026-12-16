@@ -156,20 +156,23 @@ function wireTaleBannerSlider(containerEl) {
   })();
 
   const archesEl = $("#arches");
-  archesEl.innerHTML = FEST_CONFIG.arches.map((a, idx) => `
-    <div class="col-12 col-lg-4">
-      <article class="arch fr tl rv card" style="transition-delay:${idx * 0.14}s">
-        <div class="arch-media">
-          <img data-src="${escapeHtml(archesEl.dataset[`${a.route}Image`])}" alt="" loading="lazy" decoding="async">
-        </div>
-        <div class="sc"></div>
-        <div class="n">${a.roman}</div>
-        <h3>${a.title}</h3>
-        <p>${a.desc}</p>
-        <button class="btn" data-r="${a.route}" type="button">Enter</button>
-      </article>
-    </div>
-  `).join("");
+  archesEl.innerHTML = FEST_CONFIG.arches.map((a, idx) => {
+    const image = archesEl.dataset[`${a.route}Image`];
+    return `
+      <div class="col-12 col-lg-4">
+        <article class="arch fr tl rv card" style="transition-delay:${idx * 0.14}s">
+          ${image ? `<div class="arch-media">
+            <img data-src="${escapeHtml(image)}" alt="" loading="lazy" decoding="async">
+          </div>` : ""}
+          <div class="sc"></div>
+          <div class="n">${a.roman}</div>
+          <h3>${a.title}</h3>
+          <p>${a.desc}</p>
+          <button class="btn" data-r="${a.route}" type="button">Enter</button>
+        </article>
+      </div>
+    `;
+  }).join("");
   archesEl.querySelectorAll(".arch-media").forEach(wireStack);
 
   const cinemaEl = $("#cinema-wrap");
